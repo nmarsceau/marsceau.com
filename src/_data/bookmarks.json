@@ -218,12 +218,12 @@
 				"url": "https://www.epochconverter.com"
 			},
 			{
-				"name": "ePub Reader",
-				"url": "https://epubreader.net"
-			},
-			{
 				"name": "Excalidraw",
 				"url": "https://excalidraw.com/"
+			},
+			{
+				"name": "Flow (ePub Reader)",
+				"url": "https://app.flowoss.com/"
 			},
 			{
 				"name": "Frame It",
